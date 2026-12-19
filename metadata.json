@@ -39,14 +39,14 @@
     "Contributor": "miquelduranfrigola",
     "Incorporation Date": "2021-09-09",
     "Last Packaging Date": "2026-10-07",
-    "Release": "v2.1.1",
+    "Release": "v1.0.0",
     "S3": "https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos5axz.zip",
     "DockerHub": "https://hub.docker.com/r/ersiliaos/eos5axz",
     "Docker Architecture": [
         "AMD64",
         "ARM64"
     ],
-    "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos5axz_v2.sif",
+    "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos5axz_v1.sif",
     "Model Size": 1.0,
     "Environment Size": 504.0,
     "Image Size": 523.17,
